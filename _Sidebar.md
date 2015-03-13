@@ -1,1 +1,1 @@
-Empty
+Sidebar including [[Jekyll]].
